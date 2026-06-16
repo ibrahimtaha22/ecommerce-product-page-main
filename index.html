@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sneakers Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="nav-left">
+            <h1 class="logo">sneakers</h1>
+
+            <ul class="nav-links">
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-right">
+            <div class="cart-icon-wrapper">
+              <span class="cart-icon">🛒</span>
+              <span class="cart-badge">0</span>
+            </div>
+            <img src="images/image-avatar.png" alt="avatar" class="avatar" />
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <div class="cart">
+        <div class="cart-header">Cart</div>
+        <div class="cart-checkout-box">
+          <img
+            src="images/image-product-1.jpg"
+            alt="Sneaker"
+            class="cart-image"
+          />
+          <div class="cart-content">Your cart is empty.</div>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+      <section class="product">
+        <div class="product-images">
+          <img
+            src="images/image-product-1.jpg"
+            alt="Sneaker"
+            class="main-image"
+          />
+
+          <div class="thumbnails">
+            <img src="images/image-product-1-thumbnail.jpg" alt="" />
+            <img src="images/image-product-2-thumbnail.jpg" alt="" />
+            <img src="images/image-product-3-thumbnail.jpg" alt="" />
+            <img src="images/image-product-4-thumbnail.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="product-info">
+          <p class="company">Sneaker Company</p>
+
+          <h2 class="product-title">Fall Limited Edition Sneakers</h2>
+
+          <p class="description">
+            These low-profile sneakers are your perfect casual wear companion.
+            Featuring a durable rubber outer sole, they’ll withstand everything
+            the weather can offer.
+          </p>
+
+          <div class="price-box">
+            <div class="current-price-box">
+              <h2 class="current-price">$125.00</h2>
+              <span class="discount">50%</span>
+            </div>
+
+            <p class="old-price">$250.00</p>
+          </div>
+
+          <div class="cart-actions">
+            <div class="quantity">
+              <button id="minus-button">-</button>
+              <span id="count">0</span>
+              <button id="plus-button">+</button>
+            </div>
+
+            <button class="add-cart-btn">Add to cart</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <div id="lightbox" class="lightbox-overlay">
+    <div class="lightbox-content">
+      <button class="close-lightbox">X</button>
+
+      <div class="main-image-wrapper">
+        <button class="prev-btn">⬅</button>
+        <img
+          src="path/to/main-image-1.jpg"
+          alt="Sneaker"
+          class="active-image"
+        />
+        <button class="next-btn">➡</button>
+      </div>
+
+      <div class="thumbnails-grid"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</html>
